@@ -511,6 +511,7 @@ blockquote.pull cite { display: block; margin-top: 14px; font-family: var(--sans
 .data-table .s { display: block; color: var(--muted); font-size: 14px; margin-top: 2px; }
 .data-table ul { margin: 10px 0 0; padding-left: 1.1em; color: var(--ink-soft); font-size: 15px; }
 .data-table li { margin-bottom: 4px; }
+.data-table td p { margin: 10px 0 0; max-width: 60ch; color: var(--ink-soft); font-size: 15px; }
 @media (max-width: 700px) {
   .data-table, .data-table tbody, .data-table tr, .data-table td { display: block; }
   .data-table thead { display: none; }

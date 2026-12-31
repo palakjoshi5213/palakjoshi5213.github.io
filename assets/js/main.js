@@ -311,7 +311,7 @@
     });
   }
 
-  /* ---------- About portrait: tap or Enter toggles colour (hover handles it on desktop) ---------- */
+  /* ---------- About portrait: tap or Enter toggles color (hover handles it on desktop) ---------- */
   $$(".portrait").forEach(function (p) {
     var flip = function () { p.classList.toggle("is-colour"); };
     p.addEventListener("click", flip);

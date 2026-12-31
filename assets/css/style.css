@@ -485,6 +485,10 @@ blockquote.pull cite { display: block; margin-top: 14px; font-family: var(--sans
   font-size: clamp(26px, 2.8vw, 38px); line-height: 1.1; letter-spacing: -.005em;
 }
 .theme .prose { font-size: 17px; }
+.theme__related { display: flex; flex-wrap: wrap; align-items: baseline; gap: 6px 16px; margin: 24px 0 0; }
+.theme__related span { text-transform: uppercase; letter-spacing: .14em; font-size: 11px; color: var(--muted); }
+.theme__related a { font-size: 14.5px; color: var(--ink); text-decoration: none; border-bottom: 1px solid var(--rule); padding-bottom: 1px; }
+.theme__related a:hover { border-color: var(--ink); }
 .theme-projects { display: grid; gap: 16px; grid-template-columns: repeat(auto-fill, minmax(min(100%, 200px), 1fr)); margin-top: 32px; }
 .theme-projects a { text-decoration: none; font-size: 14px; }
 .theme-projects .card__img { aspect-ratio: 3 / 2; margin-bottom: 8px; }

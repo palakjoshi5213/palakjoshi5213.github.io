@@ -411,7 +411,7 @@ a.tag:hover { border-color: var(--accent); color: var(--accent); background: tra
 .tags--card .tag { font-size: 11px; padding: 3px 10px; }
 
 .hero { margin: 0 var(--gutter); }
-.hero img { width: 100%; max-height: 84svh; object-fit: cover; background: var(--paper-deep); }
+.hero img { width: 100%; height: auto; background: var(--paper-deep); }
 
 .project-intro {
   display: grid; gap: clamp(32px, 5vw, 80px);

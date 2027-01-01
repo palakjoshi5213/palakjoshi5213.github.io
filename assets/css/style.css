@@ -475,8 +475,8 @@ blockquote.pull cite { display: block; margin-top: 14px; font-family: var(--sans
 .fig a { display: block; overflow: hidden; background: var(--paper-deep); cursor: zoom-in; }
 .fig img { width: 100%; transition: transform 1s var(--ease), opacity .4s; }
 .fig a:hover img { transform: scale(1.015); }
-.fig--cover a { height: 100%; }
-.fig--cover img { height: 100%; object-fit: cover; }
+.fig--cover a { aspect-ratio: 4 / 3; height: auto; }
+.fig--cover img { width: 100%; height: 100%; object-fit: cover; }
 .fig figcaption { font-size: 13px; color: var(--muted); padding-top: 10px; line-height: 1.5; }
 .fig figcaption b { font-weight: 400; color: var(--ink); }
 

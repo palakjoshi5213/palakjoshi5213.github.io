@@ -4,8 +4,8 @@
    ========================================================================== */
 
 :root {
-  --paper: #E9EAE4;
-  --paper-deep: #DCDED5;
+  --paper: #FFFFFF;
+  --paper-deep: #F2F2F0;
   --ink: #1C211E;
   --ink-soft: #3F4842;
   --muted: #5A635D;
@@ -116,10 +116,11 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
 .brand { text-decoration: none; display: flex; align-items: center; gap: 16px; line-height: 1; }
 .brand:hover { color: var(--ink); }
 .brand__mark {
-  position: relative; width: 46px; height: 46px; flex: none;
+  position: relative; width: 42px; height: 42px; flex: none;
   display: grid; place-items: center;
   border: 1px solid var(--ink);
-  font-family: var(--sans); font-size: 17px; font-weight: 700; letter-spacing: .08em; padding-left: .08em;
+  font-family: "Helvetica Neue", Arial, system-ui, sans-serif;
+  font-size: 16px; font-weight: 600; letter-spacing: .06em; text-indent: .06em;
   transition: background .45s var(--ease), color .45s var(--ease);
 }
 .brand:hover .brand__mark, .brand:focus-visible .brand__mark { background: var(--ink); color: var(--paper); }
@@ -201,32 +202,24 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
 .splash { min-height: 100svh; display: grid; place-items: center; }
 .splash__main { text-align: center; padding: var(--gutter); }
 .splash__name {
-  margin: 0; font-family: var(--sans); font-weight: 500; line-height: 1;
-  font-size: clamp(15px, 1.5vw, 18px); text-transform: uppercase;
+  margin: 0; font-family: "Helvetica Neue", Arial, "Segoe UI", system-ui, sans-serif;
+  font-weight: 500; line-height: 1; letter-spacing: .01em;
+  font-size: clamp(24px, 3.4vw, 34px); text-transform: none;
+  opacity: 0; animation: splash-in 1s var(--ease) .1s forwards;
 }
-.splash__name a { position: relative; display: inline-block; color: var(--ink); text-decoration: none; padding: 8px 0 12px; }
+.splash__name a { position: relative; display: inline-block; color: var(--ink); text-decoration: none; padding: 10px 2px 14px; }
 .splash__name a:focus-visible { outline: none; }
-.splash__letters { display: inline-flex; }
-.splash__letters span {
-  display: inline-block; margin: 0 .17em;
-  opacity: 0; transform: translateY(10px);
-  animation: splash-letter .9s var(--ease) calc(.15s + var(--i) * 55ms) forwards;
-  transition: transform .5s var(--ease), margin .6s var(--ease), color .5s var(--ease);
-}
-.splash__gap { width: .5em; }
-/* hairline that draws out from the centre */
+.splash__letters { display: inline-flex; white-space: nowrap; }
+.splash__letters span { display: inline-block; margin: 0; transition: color .4s var(--ease); }
+.splash__gap { width: .3em; }
+/* hairline that draws out from the centre on hover */
 .splash__name a::after {
   content: ""; position: absolute; left: 0; right: 0; bottom: 0; height: 1px;
   background: var(--accent); transform: scaleX(0); transform-origin: center;
   transition: transform .7s var(--ease);
 }
 .splash__name a:hover::after, .splash__name a:focus-visible::after { transform: scaleX(1); }
-/* letters ripple up, spread slightly and take the accent colour */
-.splash__name a:hover .splash__letters span:not(.splash__gap),
-.splash__name a:focus-visible .splash__letters span:not(.splash__gap) {
-  transform: translateY(-3px); margin: 0 .26em; color: var(--accent);
-  transition-delay: calc(var(--i) * 28ms);
-}
+.splash__name a:hover .splash__letters span, .splash__name a:focus-visible .splash__letters span { color: var(--accent); }
 
 .splash__nav {
   margin-top: 26px; display: flex; flex-wrap: wrap; justify-content: center; gap: 6px 10px;
@@ -249,7 +242,7 @@ hr { border: 0; border-top: 1px solid var(--rule); margin: 0; }
 @keyframes splash-letter { to { opacity: 1; transform: none; } }
 @keyframes splash-in { from { opacity: 0; } to { opacity: 1; } }
 @media (prefers-reduced-motion: reduce) {
-  .splash__letters span, .splash__nav { opacity: 1; transform: none; animation: none; }
+  .splash__name, .splash__letters span, .splash__nav { opacity: 1; transform: none; animation: none; }
 }
 
 /* ---------- Home slideshow ---------- */

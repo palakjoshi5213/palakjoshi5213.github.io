@@ -448,9 +448,9 @@ blockquote.pull cite { display: block; margin-top: 14px; font-family: var(--sans
   .chapter { display: grid; grid-template-columns: minmax(220px, .85fr) minmax(0, 2.5fr); column-gap: clamp(32px, 5vw, 72px); align-items: start; }
   .chapter__head { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; margin-bottom: 0; }
   /* Haven: alternate the side the heading sits on */
-  .proj-haven .chapter:nth-of-type(even) { grid-template-columns: minmax(0, 2.5fr) minmax(220px, .85fr); }
-  .proj-haven .chapter:nth-of-type(even) .chapter__head { grid-column: 2; grid-row: 1; }
-  .proj-haven .chapter:nth-of-type(even) .gallery { grid-column: 1; grid-row: 1; }
+  .chapter:nth-of-type(even) { grid-template-columns: minmax(0, 2.5fr) minmax(220px, .85fr); }
+  .chapter:nth-of-type(even) .chapter__head { grid-column: 2; grid-row: 1; }
+  .chapter:nth-of-type(even) > :not(.chapter__head) { grid-column: 1; }
 }
 /* Haven scroll: Century Gothic throughout, crimson on the first chapter */
 .proj-haven .chapter, .proj-haven .chapter .h3, .proj-haven .chapter .prose, .proj-haven .chapter figcaption {

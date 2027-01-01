@@ -442,11 +442,25 @@ blockquote.pull cite { display: block; margin-top: 14px; font-family: var(--sans
   transition: border-color .4s var(--ease);
 }
 .chapter__theme a:hover, .chapter__theme a:focus-visible { border-color: var(--accent); outline: none; }
+.desc-title { margin: 0 0 16px; font-size: 16px; letter-spacing: .01em; color: var(--ink); }
 /* Editorial scroll: the heading and its theme stay beside the images as they scroll */
 @media (min-width: 960px) {
   .chapter { display: grid; grid-template-columns: minmax(220px, .85fr) minmax(0, 2.5fr); column-gap: clamp(32px, 5vw, 72px); align-items: start; }
   .chapter__head { position: sticky; top: calc(var(--header-h) + 28px); align-self: start; margin-bottom: 0; }
+  /* Haven: alternate the side the heading sits on */
+  .proj-haven .chapter:nth-of-type(even) { grid-template-columns: minmax(0, 2.5fr) minmax(220px, .85fr); }
+  .proj-haven .chapter:nth-of-type(even) .chapter__head { grid-column: 2; grid-row: 1; }
+  .proj-haven .chapter:nth-of-type(even) .gallery { grid-column: 1; grid-row: 1; }
 }
+/* Haven scroll: Century Gothic throughout, crimson on the first chapter */
+.proj-haven .chapter, .proj-haven .chapter .h3, .proj-haven .chapter .prose, .proj-haven .chapter figcaption {
+  font-family: "Century Gothic", "Futura", "Avenir Next", "Jost", sans-serif;
+}
+.proj-haven .chapter--crimson .chapter__theme a,
+.proj-haven .chapter--crimson .chapter__head .h3 { color: #C8102E; }
+.proj-haven .chapter--crimson .chapter__theme a { border-bottom-color: transparent; }
+.proj-haven .chapter--crimson .chapter__theme a:hover,
+.proj-haven .chapter--crimson .chapter__theme a:focus-visible { border-bottom-color: #C8102E; }
 
 .gallery { display: grid; gap: clamp(12px, 1.6vw, 24px); grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 720px) {

@@ -437,11 +437,12 @@ blockquote.pull cite { display: block; margin-top: 14px; font-family: var(--sans
 .chapter__num { font-size: 12px; letter-spacing: .18em; color: var(--muted); display: block; margin-bottom: 6px; }
 .chapter__theme { margin: 0 0 2px; }
 .chapter__theme a {
-  font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: var(--accent);
+  font-size: 11px; letter-spacing: .16em; text-transform: uppercase; color: #C8102E;
   text-decoration: none; border-bottom: 1px solid transparent; padding-bottom: 2px;
   transition: border-color .4s var(--ease);
 }
-.chapter__theme a:hover, .chapter__theme a:focus-visible { border-color: var(--accent); outline: none; }
+.chapter__theme a:hover, .chapter__theme a:focus-visible { border-color: #C8102E; outline: none; }
+.chapter .h3 { color: #C8102E; }
 .desc-title { margin: 0 0 16px; font-size: 16px; letter-spacing: .01em; color: var(--ink); }
 /* Editorial scroll: the heading and its theme stay beside the images as they scroll */
 @media (min-width: 960px) {
@@ -452,15 +453,10 @@ blockquote.pull cite { display: block; margin-top: 14px; font-family: var(--sans
   .chapter:nth-of-type(even) .chapter__head { grid-column: 2; grid-row: 1; }
   .chapter:nth-of-type(even) > :not(.chapter__head) { grid-column: 1; }
 }
-/* Haven scroll: Century Gothic throughout, crimson on the first chapter */
-.proj-haven .chapter, .proj-haven .chapter .h3, .proj-haven .chapter .prose, .proj-haven .chapter figcaption {
+/* Project scroll (all projects): Century Gothic throughout the chapters */
+.chapter, .chapter .h3, .chapter .prose, .chapter figcaption {
   font-family: "Century Gothic", "Futura", "Avenir Next", "Jost", sans-serif;
 }
-.proj-haven .chapter--crimson .chapter__theme a,
-.proj-haven .chapter--crimson .chapter__head .h3 { color: #C8102E; }
-.proj-haven .chapter--crimson .chapter__theme a { border-bottom-color: transparent; }
-.proj-haven .chapter--crimson .chapter__theme a:hover,
-.proj-haven .chapter--crimson .chapter__theme a:focus-visible { border-bottom-color: #C8102E; }
 
 .gallery { display: grid; gap: clamp(12px, 1.6vw, 24px); grid-template-columns: minmax(0, 1fr); }
 @media (min-width: 720px) {
